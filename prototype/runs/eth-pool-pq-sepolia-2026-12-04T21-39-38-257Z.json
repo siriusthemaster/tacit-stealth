@@ -1,0 +1,132 @@
+{
+ "name": "eth-pool-pq",
+ "chainId": 11155111,
+ "at": "2026-12-04T21:39:38.258Z",
+ "txs": [
+  {
+   "what": "recipient registered a scheme 1 meta-address (ERC-6538 registerKeys, keys derived from its Tacit key by stealth-receive.js)",
+   "hash": "0x4b10a3809fb53569bd5c4bf46f7dadc2fd8a1bb682c18dcfd251668bd91160c9"
+  },
+  {
+   "what": "recipient registered an ERC-8441 scheme 3 meta-address (1250 B)",
+   "hash": "0xddcde9de5b8d819e739b4cbbfbbf2020efa80f71bf38ff86538f05734d3354d8"
+  },
+  {
+   "what": "sender deposited 0.0011 ETH into the Tacit pool (proof made here in 14 s)",
+   "hash": "0x7a84533d8de8d3cf29b52deffc3cd286b736f6ca62fa5872f41533f3d46a93ce"
+  },
+  {
+   "what": "stealth withdrawal, scheme 1: 0.0005 ETH from the pool to one-time 0xCaAab7C9fD3Aa25dC605169a4e2f64e47dd43Ba1, announced in the same transaction",
+   "hash": "0xe296f028a485822c4613c8d561cc5b6a3841ee9f8bd349057ec305a97fde4274"
+  },
+  {
+   "what": "stealth withdrawal, ERC-8441 scheme 3: 0.0005 ETH to one-time 0x4f2a3d76d74b367DF808b237086D284B44737fdd (ephemeral key 1121 B)",
+   "hash": "0xe94447168348ba722e92e0600f9e643143e4c708e1c460f294173d136da1e19a"
+  },
+  {
+   "what": "scheme 1: stealth-receive.js sweepEthTx sent 0.00047924634322571 ETH from the one-time address to a fresh address 0x7fD82c6234B75573511A5FD91a0C38784bb7dd73 (gas 207391)",
+   "hash": "0xaee5e7f699592884c4104e6bebdfa32b8084bdea980083dd650ba34b67ad355a"
+  },
+  {
+   "what": "scheme 3: spent from the one-time address with the recovered key, 0.00049996192236544 ETH to a fresh address 0xDFF887A8886D775dc7C245ACc985ca6b337a17B6",
+   "hash": "0x3d1f0e575c3449e488bfaa8c8e4faeb674f6a68eac988f6860f08d2dc18eb322"
+  }
+ ],
+ "lines": [
+  "* network: chain 11155111 (Sepolia), tacit code 066b350",
+  "* contracts: TacitEvmPool 0x000000c2A20657CE25f2Ba99737933D031AFBEE9, router 0x0000006C96Afa6f1cD4DF8FE19bc0d8B6A6Cd7B5, Announcer 0x55649E01B5Df198D18D95b5cc5051630cfD45564, ERC-6538 0x6538E6bf4B0eBd30A8Ea093027Ac2422ce5d6538",
+  "* funded throwaway accounts: sender 0x882cc6e1389E2A5c4Da232c208d1f086424E33f0, recipient (public) 0xf89F846e104Ccb9F53b0840ccA8ce7377A9cbff5",
+  "* recipient registered a scheme 1 meta-address (ERC-6538 registerKeys, keys derived from its Tacit key by stealth-receive.js): https://sepolia.etherscan.io/tx/0x4b10a3809fb53569bd5c4bf46f7dadc2fd8a1bb682c18dcfd251668bd91160c9",
+  "* recipient registered an ERC-8441 scheme 3 meta-address (1250 B): https://sepolia.etherscan.io/tx/0xddcde9de5b8d819e739b4cbbfbbf2020efa80f71bf38ff86538f05734d3354d8",
+  "* sender deposited 0.0011 ETH into the Tacit pool (proof made here in 14 s): https://sepolia.etherscan.io/tx/0x7a84533d8de8d3cf29b52deffc3cd286b736f6ca62fa5872f41533f3d46a93ce",
+  "* stealth withdrawal, scheme 1: 0.0005 ETH from the pool to one-time 0xCaAab7C9fD3Aa25dC605169a4e2f64e47dd43Ba1, announced in the same transaction: https://sepolia.etherscan.io/tx/0xe296f028a485822c4613c8d561cc5b6a3841ee9f8bd349057ec305a97fde4274",
+  "* stealth withdrawal, ERC-8441 scheme 3: 0.0005 ETH to one-time 0x4f2a3d76d74b367DF808b237086D284B44737fdd (ephemeral key 1121 B): https://sepolia.etherscan.io/tx/0xe94447168348ba722e92e0600f9e643143e4c708e1c460f294173d136da1e19a",
+  "* recipient scanned scheme 1 announcements: 21 in blocks 12269974+, 1 passed the view tag, 1 opened",
+  "* scheme 1: stealth-receive.js sweepEthTx sent 0.00047924634322571 ETH from the one-time address to a fresh address 0x7fD82c6234B75573511A5FD91a0C38784bb7dd73 (gas 207391): https://sepolia.etherscan.io/tx/0xaee5e7f699592884c4104e6bebdfa32b8084bdea980083dd650ba34b67ad355a",
+  "* recipient scanned scheme 3 announcements: 26 in range, 1 opened",
+  "* scheme 3: spent from the one-time address with the recovered key, 0.00049996192236544 ETH to a fresh address 0xDFF887A8886D775dc7C245ACc985ca6b337a17B6: https://sepolia.etherscan.io/tx/0x3d1f0e575c3449e488bfaa8c8e4faeb674f6a68eac988f6860f08d2dc18eb322"
+ ],
+ "tacitCommit": "066b350c2e351ff35ee4bdb5f0b884edc6ebddc1",
+ "receive": "stealth-receive.js",
+ "checks": [
+  [
+   "stealth-receive.js: the meta-address from the Tacit key, and its registerKeys calldata, match",
+   true
+  ],
+  [
+   "stealth-receive.js: registration reads back as the same meta-address",
+   true
+  ],
+  [
+   "the note is in the sender’s pool wallet",
+   true
+  ],
+  [
+   "the one-time address is not the recipient’s public address",
+   true
+  ],
+  [
+   "the one-time address holds the amount",
+   true
+  ],
+  [
+   "one transaction: the pool withdrawal and the Announcement are in the same receipt",
+   true
+  ],
+  [
+   "stealth-receive.js: the ranged scan (500 blocks a call) finds the same payments as one getLogs",
+   true
+  ],
+  [
+   "the recipient found the payment",
+   true
+  ],
+  [
+   "metadata says ETH and the exact amount",
+   true
+  ],
+  [
+   "the announcement caller is the pool’s call escrow, not the sender",
+   true
+  ],
+  [
+   "the recovered key controls the one-time address",
+   true
+  ],
+  [
+   "a different viewing key opens nothing",
+   true
+  ],
+  [
+   "stealth-receive.js: the sweep landed, sent by the one-time address",
+   true
+  ],
+  [
+   "stealth-receive.js: the fresh address got exactly the value signed",
+   true
+  ],
+  [
+   "scheme 3: found, ETH and amount in metadata",
+   true
+  ],
+  [
+   "scheme 3: the recovered key controls the one-time address",
+   true
+  ],
+  [
+   "scheme 3: a scheme 1 scan does not see it",
+   true
+  ],
+  [
+   "scheme 3: the spend left the one-time address with only dust",
+   true
+  ]
+ ],
+ "oneTime": [
+  "0xCaAab7C9fD3Aa25dC605169a4e2f64e47dd43Ba1",
+  "0x4f2a3d76d74b367DF808b237086D284B44737fdd"
+ ],
+ "announcementCaller": "0x5DEf73FA0b934eb8A4B2D591292901441623A4Cb",
+ "sender": "0x882cc6e1389E2A5c4Da232c208d1f086424E33f0",
+ "recipientPublic": "0xf89F846e104Ccb9F53b0840ccA8ce7377A9cbff5"
+}

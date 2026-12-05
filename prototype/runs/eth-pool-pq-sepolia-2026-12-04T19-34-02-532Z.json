@@ -1,0 +1,115 @@
+{
+ "name": "eth-pool-pq",
+ "chainId": 11155111,
+ "at": "2026-12-04T19:34:02.534Z",
+ "txs": [
+  {
+   "what": "recipient registered a scheme 1 meta-address (ERC-6538 registerKeys)",
+   "hash": "0x97a6a11c7ad4fed45e809cec015e597319ccbb5fc61d6fffbcaa785bba48e2bf"
+  },
+  {
+   "what": "recipient registered an ERC-8441 scheme 3 meta-address (1250 B)",
+   "hash": "0x99fa82b75bb362204666b591deb24c74a1215539e46385e7ba84af3b07fb7e02"
+  },
+  {
+   "what": "sender deposited 0.0011 ETH into the Tacit pool (proof made here in 13 s)",
+   "hash": "0x14daf296e47cbe5e9e945ac36cb4ec24717a6683cd644090faa7bd090d9b7efa"
+  },
+  {
+   "what": "stealth withdrawal, scheme 1: 0.0005 ETH from the pool to one-time 0x0bb59BC17b0cb0dEB8d494B3A478126D98F398F7, announced in the same transaction",
+   "hash": "0x9bcf76563a7b7745a41061ac17740c36e7bd17108495fb7ba1476a28d2014d8c"
+  },
+  {
+   "what": "stealth withdrawal, ERC-8441 scheme 3: 0.0005 ETH to one-time 0x3075c5C1d1d85fd2e70d2119B996Fb01Cf2B0923 (ephemeral key 1121 B)",
+   "hash": "0xffe29caaadba4c5c77f3785cb7b89b424b67057117f64fdc389e39be3b36b1b2"
+  },
+  {
+   "what": "scheme 1: spent from the one-time address with the recovered key, 0.00049997534918472 ETH to a fresh address 0x7Ef21883746EcB03715cD8bf99e4F17eC2AE8099",
+   "hash": "0x5c2b7590d2181c0ba3cdd73891235c1a00a0c226b7b57275b030213d9a9d7440"
+  },
+  {
+   "what": "scheme 3: spent from the one-time address with the recovered key, 0.00049997543678664 ETH to a fresh address 0x8ba007AE0182246225E19190c0E6abd8613Fb9CE",
+   "hash": "0x074cfd22bc7bb1f399c0c34fe20a06a7458b8b7f4e90a070748a15f1dd12c05a"
+  }
+ ],
+ "lines": [
+  "* network: chain 11155111 (Sepolia), tacit code 1098757",
+  "* contracts: TacitEvmPool 0x000000c2A20657CE25f2Ba99737933D031AFBEE9, router 0x0000006C96Afa6f1cD4DF8FE19bc0d8B6A6Cd7B5, Announcer 0x55649E01B5Df198D18D95b5cc5051630cfD45564, ERC-6538 0x6538E6bf4B0eBd30A8Ea093027Ac2422ce5d6538",
+  "* funded throwaway accounts: sender 0x0eB2F2AbBdc2b4A6Cf3e00Dd050F782862476b81, recipient (public) 0x2B49716e580257ad9D08953974DFBBcfcC9911e1",
+  "* recipient registered a scheme 1 meta-address (ERC-6538 registerKeys): https://sepolia.etherscan.io/tx/0x97a6a11c7ad4fed45e809cec015e597319ccbb5fc61d6fffbcaa785bba48e2bf",
+  "* recipient registered an ERC-8441 scheme 3 meta-address (1250 B): https://sepolia.etherscan.io/tx/0x99fa82b75bb362204666b591deb24c74a1215539e46385e7ba84af3b07fb7e02",
+  "* sender deposited 0.0011 ETH into the Tacit pool (proof made here in 13 s): https://sepolia.etherscan.io/tx/0x14daf296e47cbe5e9e945ac36cb4ec24717a6683cd644090faa7bd090d9b7efa",
+  "* stealth withdrawal, scheme 1: 0.0005 ETH from the pool to one-time 0x0bb59BC17b0cb0dEB8d494B3A478126D98F398F7, announced in the same transaction: https://sepolia.etherscan.io/tx/0x9bcf76563a7b7745a41061ac17740c36e7bd17108495fb7ba1476a28d2014d8c",
+  "* stealth withdrawal, ERC-8441 scheme 3: 0.0005 ETH to one-time 0x3075c5C1d1d85fd2e70d2119B996Fb01Cf2B0923 (ephemeral key 1121 B): https://sepolia.etherscan.io/tx/0xffe29caaadba4c5c77f3785cb7b89b424b67057117f64fdc389e39be3b36b1b2",
+  "* recipient scanned scheme 1 announcements: 8 in blocks 12269402+, 1 passed the view tag, 1 opened",
+  "* scheme 1: spent from the one-time address with the recovered key, 0.00049997534918472 ETH to a fresh address 0x7Ef21883746EcB03715cD8bf99e4F17eC2AE8099: https://sepolia.etherscan.io/tx/0x5c2b7590d2181c0ba3cdd73891235c1a00a0c226b7b57275b030213d9a9d7440",
+  "* recipient scanned scheme 3 announcements: 10 in range, 1 opened",
+  "* scheme 3: spent from the one-time address with the recovered key, 0.00049997543678664 ETH to a fresh address 0x8ba007AE0182246225E19190c0E6abd8613Fb9CE: https://sepolia.etherscan.io/tx/0x074cfd22bc7bb1f399c0c34fe20a06a7458b8b7f4e90a070748a15f1dd12c05a"
+ ],
+ "tacitCommit": "1098757404c59f41ba888d7fcc69938c8360beb1",
+ "checks": [
+  [
+   "the note is in the sender’s pool wallet",
+   true
+  ],
+  [
+   "the one-time address is not the recipient’s public address",
+   true
+  ],
+  [
+   "the one-time address holds the amount",
+   true
+  ],
+  [
+   "one transaction: the pool withdrawal and the Announcement are in the same receipt",
+   true
+  ],
+  [
+   "the recipient found the payment",
+   true
+  ],
+  [
+   "metadata says ETH and the exact amount",
+   true
+  ],
+  [
+   "the announcement caller is the pool’s call escrow, not the sender",
+   true
+  ],
+  [
+   "the recovered key controls the one-time address",
+   true
+  ],
+  [
+   "a different viewing key opens nothing",
+   true
+  ],
+  [
+   "scheme 1: the spend left the one-time address with only dust",
+   true
+  ],
+  [
+   "scheme 3: found, ETH and amount in metadata",
+   true
+  ],
+  [
+   "scheme 3: the recovered key controls the one-time address",
+   true
+  ],
+  [
+   "scheme 3: a scheme 1 scan does not see it",
+   true
+  ],
+  [
+   "scheme 3: the spend left the one-time address with only dust",
+   true
+  ]
+ ],
+ "oneTime": [
+  "0x0bb59BC17b0cb0dEB8d494B3A478126D98F398F7",
+  "0x3075c5C1d1d85fd2e70d2119B996Fb01Cf2B0923"
+ ],
+ "announcementCaller": "0xB1367C98266E070660bEc8b4145E2Afa783e6FC4",
+ "sender": "0x0eB2F2AbBdc2b4A6Cf3e00Dd050F782862476b81",
+ "recipientPublic": "0x2B49716e580257ad9D08953974DFBBcfcC9911e1"
+}

@@ -1,0 +1,124 @@
+{
+ "name": "chain-exit",
+ "chainId": 11155111,
+ "at": "2026-12-04T19:26:19.812Z",
+ "txs": [
+  {
+   "what": "deployed the TAC stand-in (ERC-2612) 0x7e2ad5798b6282e2f38999b32787da9a732e882e",
+   "hash": "0x8a9ef02a739a69d1166c7d4a136b9dc967fcf2d97ab7eb0d55c6bf2bd62fc357"
+  },
+  {
+   "what": "deployed MockTacitBlocks 0x9976e270f130375390cf1b66bf73653b4a9295c0",
+   "hash": "0x2792e70322cfbbed470bead3d05082e6d702732acc61b5021b6850ae3e84151b"
+  },
+  {
+   "what": "the chain holds 1000 stand-in TAC",
+   "hash": "0x39fadc791484026435bc3cd38ff0278805a4284c1df71312e76bc19819974f09"
+  },
+  {
+   "what": "recipient registered a scheme 1 meta-address (ERC-6538)",
+   "hash": "0x9633f918712f8a8fa300026c2abd11f1eff83dd306f3f6712121bc73386e04be"
+  },
+  {
+   "what": "block landed (stand-in for an SP1-proven block): owed[one-time] = 25 TAC, owed[ordinary] = 1 TAC",
+   "hash": "0xaba5a55bf27a2fc9ce4ad50bd013cd6e12321ce7f9d1cc6d7ca88b02a2b7250c"
+  },
+  {
+   "what": "leader announced the one-time address (ERC-5564, TAC metadata with view tag)",
+   "hash": "0x83e26a7709465b5f04da18e6c7d8b1fe3a496d3c53887f53118e3d10c4bc0bda"
+  },
+  {
+   "what": "leader sent withdraw(one-time)",
+   "hash": "0x8b8542278af7fab8e8b8d151a87a70b29768d9574048066156ed8be42487641b"
+  },
+  {
+   "what": "leader sent withdraw(ordinary)",
+   "hash": "0x674add84872844127aae6f79d4477e6900177ea6d30fc38d8a9e0d09f6adaaf1"
+  },
+  {
+   "what": "relayer sent sweepWithPermit: 24.5 tTAC re-shielded, 0.5 tTAC fee to the relayer, 0 ETH at the one-time address",
+   "hash": "0x4578401d1db758608efa73e6c778948a1eed65c7b48b3dddd923d4b4f76f0bd3"
+  }
+ ],
+ "lines": [
+  "* network: chain 11155111 (local anvil), tacit code 1098757",
+  "* funded throwaway accounts: leader 0x55C7568c9f07b64e6C98C94974f31B1Bc679FD47, recipient (public) 0xcDaF777383E7781ccF43Eea4802CDb16c68C7d76, relayer 0x2c0308b7341ee2c07F893656d157389199F03821",
+  "* deployed the TAC stand-in (ERC-2612) 0x7e2ad5798b6282e2f38999b32787da9a732e882e: local:0x8a9ef02a739a69d1166c7d4a136b9dc967fcf2d97ab7eb0d55c6bf2bd62fc357",
+  "* deployed MockTacitBlocks 0x9976e270f130375390cf1b66bf73653b4a9295c0: local:0x2792e70322cfbbed470bead3d05082e6d702732acc61b5021b6850ae3e84151b",
+  "* the chain holds 1000 stand-in TAC: local:0x39fadc791484026435bc3cd38ff0278805a4284c1df71312e76bc19819974f09",
+  "* recipient registered a scheme 1 meta-address (ERC-6538): local:0x9633f918712f8a8fa300026c2abd11f1eff83dd306f3f6712121bc73386e04be",
+  "* wallet: exit to one-time 0x971F9F3C409449dB54b453e3478d06354154422c; the spend carries announce {\"ephemeralPublicKey\":\"0x03ca01a350e6960f222d9f4c126a5091d5508ab92f36cde73c017dbf94453fa7e3\",\"viewTag\":\"0xac\"}",
+  "* block landed (stand-in for an SP1-proven block): owed[one-time] = 25 TAC, owed[ordinary] = 1 TAC: local:0xaba5a55bf27a2fc9ce4ad50bd013cd6e12321ce7f9d1cc6d7ca88b02a2b7250c",
+  "* leader announced the one-time address (ERC-5564, TAC metadata with view tag): local:0x83e26a7709465b5f04da18e6c7d8b1fe3a496d3c53887f53118e3d10c4bc0bda",
+  "* leader sent withdraw(one-time): local:0x8b8542278af7fab8e8b8d151a87a70b29768d9574048066156ed8be42487641b",
+  "* leader sent withdraw(ordinary): local:0x674add84872844127aae6f79d4477e6900177ea6d30fc38d8a9e0d09f6adaaf1",
+  "* recipient scanned: 1 scheme 1 announcements since block 12271374, opened 1; 25 tTAC and 0 ETH at the one-time address",
+  "* relayer sent sweepWithPermit: 24.5 tTAC re-shielded, 0.5 tTAC fee to the relayer, 0 ETH at the one-time address: local:0x4578401d1db758608efa73e6c778948a1eed65c7b48b3dddd923d4b4f76f0bd3"
+ ],
+ "tacitCommit": "1098757404c59f41ba888d7fcc69938c8360beb1",
+ "checks": [
+  [
+   "the wallet read the meta-address from ERC-6538",
+   true
+  ],
+  [
+   "an address with no registration gives no meta-address (no silent fallback)",
+   true
+  ],
+  [
+   "the leader book took the announcement",
+   true
+  ],
+  [
+   "the exit pass paid both exits",
+   true
+  ],
+  [
+   "found, with the stand-in token and the exact amount in metadata",
+   true
+  ],
+  [
+   "the recovered key controls the one-time address",
+   true
+  ],
+  [
+   "the announcement caller is the leader, not the sender",
+   true
+  ],
+  [
+   "the TAC is at the one-time address, which has no ETH",
+   true
+  ],
+  [
+   "the ordinary exit has no announcement",
+   true
+  ],
+  [
+   "a different viewing key opens nothing",
+   true
+  ],
+  [
+   "the one-time address is empty and never held ETH",
+   true
+  ],
+  [
+   "the deposit for the recipient’s commitment is recorded",
+   true
+  ],
+  [
+   "the relayer was paid in TAC",
+   true
+  ],
+  [
+   "the same permit cannot be used twice",
+   true
+  ]
+ ],
+ "contracts": {
+  "TAC": "0x7e2ad5798b6282e2f38999b32787da9a732e882e",
+  "BLOCKS": "0x9976e270f130375390cf1b66bf73653b4a9295c0"
+ },
+ "oneTime": "0x971F9F3C409449dB54b453e3478d06354154422c",
+ "leader": "0x55C7568c9f07b64e6C98C94974f31B1Bc679FD47",
+ "recipientPublic": "0xcDaF777383E7781ccF43Eea4802CDb16c68C7d76"
+}

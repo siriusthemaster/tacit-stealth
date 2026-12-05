@@ -1,0 +1,24 @@
+{
+  "name": "tacit-stealth-withdraw-prototype",
+  "version": "0.1.0",
+  "description": "Sepolia prototype of stealth address withdrawals (ERC-5564 / ERC-6538) for Tacit",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "test:e2e": "bash test/e2e-anvil.sh",
+    "build:contracts": "cd contracts && forge build",
+    "demo:chain-exit": "node demo-chain-exit.mjs",
+    "demo:eth-pool": "node demo-eth-pool.mjs",
+    "demo:eth-pool:pq": "PQ=1 node demo-eth-pool.mjs",
+    "gas": "node scripts/gas.mjs"
+  },
+  "author": "Sirius",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "viem": "^2.58.10"
+  },
+  "devDependencies": {
+    "@scopelift/stealth-address-sdk": "^1.0.0-beta.5"
+  },
+  "private": true
+}
