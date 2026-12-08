@@ -1,6 +1,8 @@
 Stealth address withdrawals for Tacit
 =====================================
 
+[![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 By Sirius. A spec and a Sepolia prototype for the Tacit governance proposal "Stealth address withdrawals (ERC-5564) for tacit".
 
 - SPEC.md: the design, the threat model, the changes it needs, and open questions for Ross and the community.
